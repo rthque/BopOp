@@ -173,6 +173,13 @@ npm test             # les rapides PUIS toute la suite navigateur
 `.github/workflows/deploy.yml`, qui publie le dépôt tel quel sur GitHub Pages
 (`bopop.pro`). Une PR laissée ouverte ne met **rien** en ligne.
 
+> **HORS LIGNE depuis le 2026-12-30** (demande de Quentin). `deploy.yml` ne
+> publie plus que le dossier `offline/` : un avis « BopOp est hors ligne », sans
+> aucun script, sur toutes les adresses (`/`, `/test`…). L'app reste intacte dans
+> le dépôt et testée à chaque PR ; les données de l'équipe (Firebase, et le
+> relevé dans chaque navigateur) ne sont pas touchées. **Pour remettre en ligne :**
+> remettre `path: .` dans `deploy.yml` et supprimer `tests/unit/offline.test.js`.
+
 **La version test** — `bopop.pro/test`, le dossier `test/` du dépôt (publié lui
 aussi, puisque tout le dépôt l'est). C'est là que Quentin valide un changement
 avant l'équipe. Son `index.html` porte `<meta name="bopop-preview">` : elle garde
@@ -246,6 +253,7 @@ represcrire sans nouvelle raison.
 | 2026-10-08 | Les **équipements** (8 symboles du plan) sont dessinés en petit, encre atténuée, en arc **en haut à gauche** de chaque cadran ; ils ne captent aucun toucher ; légende sous celle de la carte | « Sobrement et discrètement » : les câbles partent en haut à droite et en bas à gauche, le nom est dessous — c'est le coin libre. Mêmes symboles que le plan affiché, rien à réapprendre |
 | 2026-10-09 | **Annulé : BopOp V2.** La reconstruction (dépôt `BopOp-v2`) est abandonnée ; son robot, qui écrasait `test/` à chaque mise à jour, est **désactivé** (workflow « Publish test », réactivable). La v1 reste la base | « La première version est celle qui me convient le mieux. » La v2 n'allait pas du tout |
 | 2026-10-09 | `bopop.pro/test` = **la v1 + le changement à valider** (aujourd'hui : les strings du plan) | Une seule adresse de test, à côté du vrai site, construite à partir de lui |
+| 2026-12-30 | **BopOp mis hors ligne** : `bopop.pro` n'affiche plus qu'un avis (`offline/`). Code et données gardés tels quels, retour en une ligne | « Mets hors ligne ce projet pour le moment. » Un avis plutôt qu'une page blanche : l'équipe sait que c'est voulu, et l'adresse reste à nous |
 
 ## Règles de travail
 
