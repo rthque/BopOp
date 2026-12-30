@@ -23,8 +23,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # OFFLINE since 2026-12-30, at Quentin's request: bopop.pro shows only the
+      # notice in offline/. The app itself is untouched in this repository and
+      # still tested on every PR. To bring BopOp back, set `path: .` again.
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: offline
       - id: deployment
         uses: actions/deploy-pages@v4
