@@ -15,7 +15,9 @@ concurrency:
 jobs:
   test:
     name: Playwright
-    runs-on: ubuntu-latest
+    # Pinned: on 2026-12-30 ubuntu-latest became 26.04, and Playwright 1.56.1
+    # refuses to install its browser there. Move up together with Playwright.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
