@@ -174,8 +174,10 @@ npm test             # les rapides PUIS toute la suite navigateur
 (`bopop.pro`). Une PR laissée ouverte ne met **rien** en ligne.
 
 > **HORS LIGNE depuis le 2026-12-30** (demande de Quentin). `deploy.yml` ne
-> publie plus que le dossier `offline/` : un avis « BopOp est hors ligne », sans
-> aucun script, sur toutes les adresses (`/`, `/test`…). L'app reste intacte dans
+> publie plus que le dossier `offline/` : depuis le 2027-01-02, une **page
+> entièrement blanche** (titre vide, aucun texte, aucune image, aucune icône,
+> aucun script, blanc forcé même en mode sombre), servie aussi en `404.html` donc
+> sur toutes les adresses (`/`, `/test`…). L'app reste intacte dans
 > le dépôt et testée à chaque PR ; les données de l'équipe (Firebase, et le
 > relevé dans chaque navigateur) ne sont pas touchées. **Pour remettre en ligne :**
 > remettre `path: .` dans `deploy.yml` et supprimer `tests/unit/offline.test.js`.
@@ -254,6 +256,7 @@ represcrire sans nouvelle raison.
 | 2026-10-09 | **Annulé : BopOp V2.** La reconstruction (dépôt `BopOp-v2`) est abandonnée ; son robot, qui écrasait `test/` à chaque mise à jour, est **désactivé** (workflow « Publish test », réactivable). La v1 reste la base | « La première version est celle qui me convient le mieux. » La v2 n'allait pas du tout |
 | 2026-10-09 | `bopop.pro/test` = **la v1 + le changement à valider** (aujourd'hui : les strings du plan) | Une seule adresse de test, à côté du vrai site, construite à partir de lui |
 | 2026-12-30 | **BopOp mis hors ligne** : `bopop.pro` n'affiche plus qu'un avis (`offline/`). Code et données gardés tels quels, retour en une ligne | « Mets hors ligne ce projet pour le moment. » Un avis plutôt qu'une page blanche : l'équipe sait que c'est voulu, et l'adresse reste à nous |
+| 2027-01-02 | L'avis « hors ligne » est remplacé par une **page entièrement blanche** ; ses icônes et son logo sont retirés de `offline/`. Même bascule, même retour | Demande de Quentin : rien d'affiché |
 
 ## Règles de travail
 
